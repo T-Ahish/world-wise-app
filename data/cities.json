@@ -1,0 +1,17 @@
+{
+  "cities": [
+    {
+      "cityName": "Chennai",
+      "country": "India",
+      "emoji": "🇮🇳",
+      "date": "2026-04-17T05:40:28.968Z",
+      "notes": "",
+      "position": {
+        "lat": "12.994522024329207",
+        "lng": "80.2266311645508"
+      },
+      "id": "1DOFT8tV07o"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
